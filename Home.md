@@ -1,1 +1,1 @@
-Home
+![Screenshot 2023-10-15 234803](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221691/43d53f13-2c2d-4b48-af52-7769e1a90d6b)
