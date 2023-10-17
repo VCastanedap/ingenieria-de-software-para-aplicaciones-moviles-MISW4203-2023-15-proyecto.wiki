@@ -1,0 +1,5 @@
+| Identificador           | HU008                               | 
+|-------------------------|-------------------------------------| 
+| Nombre                  | Asociar tracks con un álbum         | 
+| Descripción             | Como coleccionista quiero agregar tracks a un álbum para actualizar el cátalogo |  
+| Autor                   | [Victor Danilo Castañeda]()        |
