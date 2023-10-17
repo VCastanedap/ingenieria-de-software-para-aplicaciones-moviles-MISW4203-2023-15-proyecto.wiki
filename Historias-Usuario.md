@@ -1,11 +1,11 @@
 ### Listado de historias de usuario
 | Código  | Nombre               | Descripción     | Responsable      | 
 |----------------|----------------------|-----------------|------------------|
-| [HU001](HU001-Ingresar) | Ingresar | Como usuario de Caja de Seguridad quiero ingresar al sistema tan solo digitando mi Clave maestra para acceder al sistema y gestionar mi información confidencial | Victor Danilo Castañeda |
-| [HU002](HU002-Visualizar-información-de-la-aplicación) | Visualizar información de la aplicación | Como usuario de Caja de seguridad quiero visualizar el logo, la descripción de la aplicación en la ventana principal del sistema para entender fácilmente el propósito de la aplicación | Victor Danilo Castañeda |
-| [HU003](HU003-Editar-elemento-de-seguridad-Login) | Editar elemento de seguridad de tipo Login | Como usuario de caja de seguridad quiero editar un elemento de seguridad de tipo login desde la ventana principal del sistema para cambiar rápidamente la información en los elementos de seguridad de login | Victor Danilo Castañeda |
-| [HU004](HU004-Editar-elemento-de-seguridad-de-tipo-Identificación) | Editar elemento de seguridad de tipo Identificación | Como usuario de caja de seguridad quiero editar un elemento de seguridad de tipo identificación desde la ventana principal del sistema para modificar rápidamente los elementos de seguridad de tipo identificacióna | Victor Danilo Castañeda |
-| [HU005](HU05:-Consultar-listado-de-coleccionistas) | Consultar el listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Victor Danilo Castañeda |
-| [HU006](HU06:-Consultar-la-información-detallada-de-colleccionista) | Consultar la información detallada de un coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gusto musicales | Victor Danilo Castañeda |
-| [HU007](HU07:-Crear-un-álbum) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado para mantener la lista actualizada | Victor Danilo Castañeda |
-| [HU008](HU08:-Asociar-tracks-con-álbum) | Asociar Tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el cátalogo | Victor Danilo Castañeda |
+| [HU001](HU01:-Consultar-catálogo-de-álbumes) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesen |  |
+| [HU002](HU02:-Consultar-la-información-detallada-de-un-álbum) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |  |
+| [HU003](HU03:-Consultar-el-listado-de-artistas) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan |  |
+| [HU004](HU04:-Consultar-la-información-detallada-de-un-artista) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información de él |  |
+| [HU005](HU05:-Consultar-listado-de-coleccionistas) | Consultar el listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |  |
+| [HU006](HU06:-Consultar-la-información-detallada-de-colleccionista) | Consultar la información detallada de un coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gusto musicales |  |
+| [HU007](HU07:-Crear-un-álbum) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado para mantener la lista actualizada |  |
+| [HU008](HU08:-Asociar-tracks-con-álbum) | Asociar Tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el cátalogo |  |
