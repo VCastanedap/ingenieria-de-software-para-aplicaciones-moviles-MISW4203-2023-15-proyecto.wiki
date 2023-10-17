@@ -5,7 +5,9 @@
 
   [Backlog and Board](https://github.com/users/VCastanedap/projects/3/views/1)
 
-  [Evidencia de reunión](https://uniandes-my.sharepoint.com/:b:/r/personal/e_tijaro_uniandes_edu_co/Documents/Contrato.pdf?csf=1&web=1&e=eab8CF)
+  [Contrato](https://uniandes-my.sharepoint.com/:b:/r/personal/e_tijaro_uniandes_edu_co/Documents/Contrato.pdf?csf=1&web=1&e=eab8CF)
+
+  [Evidencia](https://uniandes-my.sharepoint.com/:x:/g/personal/v_castanedap_uniandes_edu_co/EdUAvtgFNBxAgsCVeGWJbXIB54AeL7Zr1cpuAc5jQLTt3A?e=8ezODz)
 
 ---------
 #### Sprint 1
