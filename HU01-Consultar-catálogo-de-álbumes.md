@@ -6,7 +6,7 @@
 |-------------------------|--------------------------------------------------------| 
 | Nombre                  | Consultar catálogo de álbumes | 
 | Descripción             | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesen |  
-| Criterios de aceptación        | La interfaz (Home) que permitir el acceso y navegación de los visitantes sin registro. |
+| Criterios de aceptación        | La interfaz (Home) que permitir el acceso de los visitantes sin registro. |
 | | La interfaz debe permitir al usuario navegar hasta el catálogo de los álbumes |
 | | Los álbumes deben visualizar con una imagen, su nombre, el valor y estatus si aplica|
 | | Se deben ordenar por el top de los álbumes agregados recientemente |
