@@ -17,7 +17,7 @@
 
 
 
-## Revisión HU01: Consultar catálogo de álbumes
+## Revisión HU05: Consultar el listado de artistas
 
 | Criterio        | Revisión |
 | --------------- | -------- |
