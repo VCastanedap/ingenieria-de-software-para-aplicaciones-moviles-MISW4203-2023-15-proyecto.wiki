@@ -1,12 +1,3 @@
-| Identificador           | HU02: Consultar la información detallada de un álbum | 
-|-------------------------|--------------------------------------------------------| 
-| Nombre                  | Consultar la información detallada de un álbum | 
-| Descripción             | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |  
-| Autor                   | |
-
-
-
-
 # Detalle de la historia de usuario
 
 ## HU02: Consultar la información detallada de un álbum
