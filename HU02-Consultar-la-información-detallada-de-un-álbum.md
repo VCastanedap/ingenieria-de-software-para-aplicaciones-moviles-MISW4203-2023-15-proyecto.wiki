@@ -17,7 +17,7 @@
 
 
 
-## Revisión HU01: Consultar catálogo de álbumes
+## Revisión HU02: Consultar catálogo de álbumes
 
 | Criterio        | Revisión |
 | --------------- | -------- |
