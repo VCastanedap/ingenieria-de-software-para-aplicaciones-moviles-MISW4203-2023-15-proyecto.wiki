@@ -15,7 +15,7 @@
 
 
 
-## Revisión HU01: Consultar catálogo de álbumes
+## Revisión HU06: Consultar la información detallada de un coleccionista
 
 | Criterio        | Revisión |
 | --------------- | -------- |
