@@ -3,7 +3,7 @@
 
   [Historias usuario](Historias-Usuario)
 
-  [Backlog](Historias-Usuario)
+  [Backlog](Backlog)
 
   [Board](https://github.com/users/VCastanedap/projects/3/views/1)
 
