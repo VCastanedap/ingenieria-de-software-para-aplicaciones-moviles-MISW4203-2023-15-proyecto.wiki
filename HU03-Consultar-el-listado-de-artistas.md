@@ -11,7 +11,7 @@
 | | Los artistas se deben visualizar con una imagen, nombre del artista oagrupacion.|
 | | debe estar ordenado por el top de los agregados mas recientes |
 | | Deben existir Pruebas e2e que aseguren la navegación y visualizacion correcta de la lista de artistas. |
-| Prototipo                      |   Home: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/bcd2e4d5-a647-4eaf-855c-993998a7e4d5)  <br><br/>   Lista de Artistas: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/f85e58ad-c681-4fce-a6fd-2f89a0a608f7)   <br><br/>    Navegabilidad: https://www.figma.com/proto/psmAYxHHh5mYXsRAfEeRyq/Untitled?type=design&node-id=1-363&t=yommoR1ihcBd5Z2F-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A107&show-proto-sidebar=1 |
+| Prototipo                      |   Home: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/bcd2e4d5-a647-4eaf-855c-993998a7e4d5)  <br><br/>   Lista de Artistas: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/f85e58ad-c681-4fce-a6fd-2f89a0a608f7)   <br><br/>    Navegabilidad Flow Visitante: https://www.figma.com/proto/psmAYxHHh5mYXsRAfEeRyq/Untitled?type=design&node-id=1-363&t=yommoR1ihcBd5Z2F-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A107&show-proto-sidebar=1 |
 |
 
 
