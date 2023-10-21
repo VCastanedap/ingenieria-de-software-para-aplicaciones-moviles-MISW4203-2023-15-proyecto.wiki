@@ -10,7 +10,7 @@
 | | La interfaz debe permitir al usuario navegar hasta el catálogo de los álbumes |
 | | Los álbumes deben visualizar con una imagen, su nombre, el valor y estatus si aplica|
 | | Se deben ordenar por el top de los álbumes agregados recientemente |
-| Prototipo                      |   Home: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/a1776e9f-9d65-417c-b520-ae6be448ff3d)  Catalogo Album: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/a1421ab7-e0cf-4e78-b53c-36c6d9662bc7)   <br><br/>    Navegabilidad: https://www.figma.com/proto/psmAYxHHh5mYXsRAfEeRyq/Untitled?type=design&node-id=1-363&t=yommoR1ihcBd5Z2F-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A107&show-proto-sidebar=1 |
+| Prototipo                      |   Home: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/a1776e9f-9d65-417c-b520-ae6be448ff3d)  <br><br/>   Catalogo Album: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/a1421ab7-e0cf-4e78-b53c-36c6d9662bc7)   <br><br/>    Navegabilidad: https://www.figma.com/proto/psmAYxHHh5mYXsRAfEeRyq/Untitled?type=design&node-id=1-363&t=yommoR1ihcBd5Z2F-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A107&show-proto-sidebar=1 |
 |
 
 
