@@ -10,7 +10,8 @@
 | | La interfaz debe permitir al usuario navegar hasta el detalle de álbum desde la vista de "catálogo de los álbumes" |
 | | Los álbumes deben visualizar una imagen, nombre del album, el valor y estatus si aplica, los traks que tiene asociados, los artistas asociados al álbum, una descripción, el género, la fecha de lanzamiento, casa discográfica y la lista de comentarios. |
 | | Un botón de agregar comentario, el cual lo llevara a registrarse en la aplicaicon. |
-| Prototipo                      |   detalle de un álbum: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/f11c5b66-20a4-41e2-8966-129ec94377b5)  <br><br/>   Lista de comentarios: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/3a357f55-fdf5-4b25-a0d7-5b789ad1515e)   <br><br/>    Navegabilidad: https://www.figma.com/proto/psmAYxHHh5mYXsRAfEeRyq/Untitled?type=design&node-id=1-363&t=yommoR1ihcBd5Z2F-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A107&show-proto-sidebar=1 |
+| | Deben existir Pruebas e2e que aseguren la navegabilidad y creación de correcta de detalles de album  . |
+| Prototipo                      |   Detalle de un álbum: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/f11c5b66-20a4-41e2-8966-129ec94377b5)  <br><br/>   Lista de comentarios: ![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/3a357f55-fdf5-4b25-a0d7-5b789ad1515e)   <br><br/>    Navegabilidad: https://www.figma.com/proto/psmAYxHHh5mYXsRAfEeRyq/Untitled?type=design&node-id=1-363&t=yommoR1ihcBd5Z2F-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A107&show-proto-sidebar=1 |
 |
 
 
