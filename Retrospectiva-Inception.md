@@ -1,4 +1,4 @@
-#Retrospectiva
+# Retrospectiva
 
 ![Retrospectiva](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/4f8b5fee-9b57-4371-8ee6-7e4162121964)
 
