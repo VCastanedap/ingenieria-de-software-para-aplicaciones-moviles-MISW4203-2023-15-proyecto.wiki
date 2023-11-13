@@ -4,7 +4,7 @@
 
 [Link Figma](https://www.figma.com/file/psmAYxHHh5mYXsRAfEeRyq/Untitled?type=design&node-id=0%3A1&mode=design&t=zzpm8xj9Ty06MC4G-1)
 
-# Diagramas:
+# Diagramas
 
 ## Modelo de despliegue
 ![Modelo-Despliegue](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/3623420/702414de-4ea7-4df7-b2e6-72ab86c3ecd7)
