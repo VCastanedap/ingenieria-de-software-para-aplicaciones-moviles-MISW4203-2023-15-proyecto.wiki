@@ -1,4 +1,4 @@
-#### Inception
+#### Documentacion
 * [Inception](Inception)
 
   [Historias usuario](Historias-Usuario)
@@ -9,10 +9,14 @@
   
   [Diseño](Diseño)
 
+  [Plan de pruebas](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/files/13406362/Plan.de.pruebas.pdf)
+
+
+
   [Contrato](https://uniandes-my.sharepoint.com/:b:/g/personal/e_tijaro_uniandes_edu_co/EW546vIY1sVIjX2RbmvpMiIBNtFZ55fL3mFgylkrNR8KKQ?email=jm.gonzalez1844%40uniandes.edu.co&e=8LIedA)
-[Plan de Pruebas](
-[Plan de pruebas.pdf](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/files/13406362/Plan.de.pruebas.pdf)
-)
+
+
+---------
 
   [Evidencia Semana 1](https://uniandes-my.sharepoint.com/:x:/g/personal/v_castanedap_uniandes_edu_co/EdUAvtgFNBxAgsCVeGWJbXIB54AeL7Zr1cpuAc5jQLTt3A?e=8ezODz)
 
