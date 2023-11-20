@@ -31,7 +31,7 @@
 
    [Evidencia Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/EcCODRY6wLZNi2UxsdFiM8QBIkHwhuIIzg9sZJZobfwbGA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=qePlq4)
 
-    [Retrospectiva  Inception](Retrospectiva-Inception)
+    [Retrospectiva  sprint2](![image](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/3eba68fb-b36d-4f31-a392-badad8343834))
 
 ---------
 #### Sprint 1
