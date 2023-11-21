@@ -16,6 +16,8 @@
   [Contrato](https://uniandes-my.sharepoint.com/:b:/g/personal/e_tijaro_uniandes_edu_co/EW546vIY1sVIjX2RbmvpMiIBNtFZ55fL3mFgylkrNR8KKQ?email=jm.gonzalez1844%40uniandes.edu.co&e=8LIedA)
 
 
+  [BurnDown chart Por Sprint](https://uniandes-my.sharepoint.com/:i:/g/personal/v_castanedap_uniandes_edu_co/EV_gYxtnsK9DjM95RdqGZ6EBkxK55eRnIG5-XnouMrjxmw?e=oag5Tg)
+
 ---------
 
   [Evidencia Semana 1](https://uniandes-my.sharepoint.com/:x:/g/personal/v_castanedap_uniandes_edu_co/EdUAvtgFNBxAgsCVeGWJbXIB54AeL7Zr1cpuAc5jQLTt3A?e=8ezODz)
@@ -33,8 +35,6 @@
 
 
 [Retrospectiva Sprint2](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/c3b4a93e-a47e-4f66-89ea-1f334f0ad3b9)
-
-
 
 
 ---------
