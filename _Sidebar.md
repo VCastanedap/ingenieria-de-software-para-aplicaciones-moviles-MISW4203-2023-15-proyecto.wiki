@@ -34,6 +34,12 @@
    [Evidencia Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/EcCODRY6wLZNi2UxsdFiM8QBIkHwhuIIzg9sZJZobfwbGA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=qePlq4)
 
 
+   [Evidencia Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/EWHZsvJsTChEq8qndO8KN0wBSawcWEQ2wxNmvenBzs8jMg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=f0Dbbg)
+
+
+   [Evidencia Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/EWHZsvJsTChEq8qndO8KN0wBSawcWEQ2wxNmvenBzs8jMg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=f0Dbbg)
+
+
 [Retrospectiva Sprint2](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/c3b4a93e-a47e-4f66-89ea-1f334f0ad3b9)
 
 
