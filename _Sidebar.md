@@ -50,6 +50,9 @@
 [Retrospectiva Sprint2](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/c3b4a93e-a47e-4f66-89ea-1f334f0ad3b9)
 
 
+[Perfilamieto](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/files/13537708/Perfilamieto.pdf)
+)
+
 ---------
 #### Sprint 1
 * [Sprint 1](Sprint-1)
