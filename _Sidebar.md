@@ -20,6 +20,8 @@
 
   [BurnDown chart Por Sprint2](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/acce6483-05c9-431d-a660-9a7ebfd9e1d8)
 
+[Perfilamieto](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/files/13537708/Perfilamieto.pdf)
+
 
 
   [Evidencia revisión de estimación](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/EfrR97ocbopNt0ZakbpLj7IBxpspfPQ6yDavNHs90qyUtw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=HZLN80)
@@ -50,8 +52,6 @@
 [Retrospectiva Sprint2](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/assets/124221474/c3b4a93e-a47e-4f66-89ea-1f334f0ad3b9)
 
 
-[Perfilamieto](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/files/13537708/Perfilamieto.pdf)
-)
 
 ---------
 #### Sprint 1
