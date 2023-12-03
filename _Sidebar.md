@@ -9,7 +9,10 @@
   
   [Diseño](Diseño)
 
-  [Plan de pruebas](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/files/13406362/Plan.de.pruebas.pdf)
+   [Plan de pruebas y resultados](https://github.com/VCastanedap/ingenieria-de-software-para-aplicaciones-moviles-MISW4203-2023-15-proyecto/files/13538094/Estrategia.Pruebas.Aplicaciones.Moviles.pdf)
+
+
+
 
 
 
