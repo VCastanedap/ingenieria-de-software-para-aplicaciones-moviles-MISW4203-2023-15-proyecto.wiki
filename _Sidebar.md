@@ -18,6 +18,10 @@
 
   [BurnDown chart Por Sprint](https://uniandes-my.sharepoint.com/:i:/g/personal/v_castanedap_uniandes_edu_co/EV_gYxtnsK9DjM95RdqGZ6EBkxK55eRnIG5-XnouMrjxmw?e=oag5Tg)
 
+
+  [Evidencia revisión de estimación](https://uniandes-my.sharepoint.com/:v:/g/personal/v_castanedap_uniandes_edu_co/EfrR97ocbopNt0ZakbpLj7IBxpspfPQ6yDavNHs90qyUtw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=HZLN80)
+
+
 ---------
 
   [Evidencia Semana 1](https://uniandes-my.sharepoint.com/:x:/g/personal/v_castanedap_uniandes_edu_co/EdUAvtgFNBxAgsCVeGWJbXIB54AeL7Zr1cpuAc5jQLTt3A?e=8ezODz)
